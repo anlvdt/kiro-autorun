@@ -82,23 +82,6 @@ Default banned keywords include: `rm -rf`, `sudo rm`, `chmod 777`, `curl | sh`, 
 
 [![GitHub](https://img.shields.io/badge/GitHub-anlvdt-181717?style=for-the-badge&logo=github)](https://github.com/anlvdt)
 
-## Support
-
-If you find this project useful and it saves you hours of clicking, consider supporting the author!
-
-### Bank Transfer
-
-| Method | Account | Name |
-|--------|---------|------|
-| MB Bank | `0360126996868` | LE VAN AN |
-| Momo | `0976896621` | LE VAN AN |
-
-### Shopee Affiliate
-
-[![Shopee](https://img.shields.io/badge/Shopee-EE4D2D?style=for-the-badge&logo=shopee&logoColor=white)](https://s.shopee.vn/7AYWh5NzOB)
-
-**[View products on Shopee](https://s.shopee.vn/7AYWh5NzOB)** - Just one click helps! Thank you!
-
 ## License
 
 MIT License - Copyright (c) 2026 Le An (Vietnam IT)
